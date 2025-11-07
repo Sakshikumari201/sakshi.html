@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name - Resume</title>
+
+  <style>
+    /* --------------------------
+       GLOBAL STYLES
+    --------------------------- */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f6fa;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    .container {
+      max-width: 800px;
+      background: #fff;
+      margin: 40px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: #333;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #555;
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    h3 {
+      margin-top: 20px;
+      color: #007bff;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 5px;
+      font-size: 18px;
+    }
+
+    p, li {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* --------------------------
+       HEADER SECTION
+    --------------------------- */
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .contact {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .contact a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* --------------------------
+       SECTION LAYOUT
+    --------------------------- */
+    section {
+      margin-bottom: 25px;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+
+    .skill, .project {
+      background: #f0f4ff;
+      padding: 10px 15px;
+      border-radius: 8px;
+    }
+
+    .project-title {
+      font-weight: 600;
+      color: #333;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media print {
+      body { background: white; }
+      .container { box-shadow: none; border: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>Your Name</h1>
+      <h2>Frontend Developer</h2>
+      <div class="contact">
+        📧 <a href="mailto:you@example.com">you@example.com</a> |
+        🔗 <a href="https://github.com/yourusername">github.com/yourusername</a> |
+        📞 +91 99999 99999
+      </div>
+    </div>
+
+    <!-- Education -->
+    <section>
+      <h3>Education</h3>
+      <p><strong>B.Tech in Computer Science</strong><br>
+      XYZ University, 2021–2025</p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h3>Technical Skills</h3>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">Linux / Ubuntu</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h3>Projects</h3>
+      <div class="projects">
+        <div class="project">
+          <div class="project-title">Portfolio Website</div>
+          <p>Designed and built a personal portfolio using HTML, CSS, and JavaScript to showcase projects and contact details.</p>
+        </div>
+        <div class="project">
+          <div class="project-title">Tutor Booking Platform</div>
+          <p>Developed a React + Node.js platform connecting students with tutors in real-time with feedback features.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section>
+      <h3>Experience</h3>
+      <p><strong>Frontend Intern — ABC Tech Pvt. Ltd.</strong><br>
+      Jun 2024 – Aug 2024<br>
+      Built responsive web pages, optimized load times, and collaborated with backend teams for API integration.</p>
+    </section>
+
+    <!-- Achievements -->
+    <section>
+      <h3>Achievements</h3>
+      <ul>
+        <li>Winner of Web Dev Hackathon 2024</li>
+        <li>Certified Java Developer (Oracle)</li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      © <script>document.write(new Date().getFullYear())</script> Your Name — Built with ❤️ on Ubuntu
+    </footer>
+  </div>
+</body>
+</html>
+
