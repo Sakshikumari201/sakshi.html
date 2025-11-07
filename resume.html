@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220; /* darker card */
+      --muted:#9aa7bf;
+      --accent:#7c5cff;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      --max-width:1100px;
+      color-scheme: dark;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: radial-gradient(1200px 400px at 10% 10%, rgba(124,92,255,0.08), transparent),
+                  linear-gradient(180deg, var(--bg) 0%, #071021 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(8px);
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:20px;
+    }
+
+    .brand{
+      display:flex;align-items:center;gap:14px;
+    }
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#44d1ff);
+      display:flex;align-items:center;justify-content:center;font-weight:800;
+      font-size:18px;color:white;box-shadow:0 6px 18px rgba(124,92,255,0.14);
+    }
+
+    nav a{
+      color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600;font-size:14px
+    }
+    nav a:hover{color:#fff}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 360px 1fr;
+      gap:24px;
+    }
+
+    /* Sidebar */
+    .sidebar{
+      background:var(--card);
+      padding:20px;border-radius:14px;min-height:320px;
+    }
+
+    .photo{
+      width:100%;height:260px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#102037,#07202b);
+      display:flex;align-items:center;justify-content:center;font-size:48px;color:rgba(255,255,255,0.12);
+      margin-bottom:14px;
+    }
+
+    h1{margin:0;font-size:22px}
+    .sub{color:var(--muted);margin-top:6px;font-size:13px}
+
+    .bio{margin-top:12px;color:var(--muted);font-size:14px}
+
+    .socials{display:flex;gap:10px;margin-top:14px}
+    .pill{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;font-size:13px;color:var(--muted)}
+
+    /* Main */
+    main{
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+      border-radius:14px;padding:20px;
+    }
+
+    .section{margin-bottom:18px}
+    .section h2{margin:0 0 14px 0;font-size:18px}
+
+    .projects{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+    .card{background:var(--glass);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0;font-size:15px}
+    .card p{margin:8px 0 0 0;color:var(--muted);font-size:13px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:8px 10px;border-radius:10px;background:rgba(255,255,255,0.02);font-weight:600;color:var(--muted);font-size:13px}
+
+    .contact-form{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+    .contact-form input,.contact-form textarea{grid-column:span 2;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    .contact-form textarea{min-height:120px;resize:vertical}
+    .btn{background:linear-gradient(90deg,var(--accent),#44d1ff);padding:10px 14px;border-radius:12px;border:none;color:white;font-weight:700;cursor:pointer}
+
+    footer{display:flex;justify-content:space-between;align-items:center;margin-top:16px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .grid{grid-template-columns:1fr;}
+      .photo{height:200px}
+      .contact-form{grid-template-columns:1fr}
+      .contact-form input,.contact-form textarea{grid-column:span 1}
+      nav a{display:none}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">YS</div>
+        <div>
+          <div style="font-weight:800;font-size:15px">Your Name</div>
+          <div style="color:var(--muted);font-size:13px;margin-top:4px">Frontend Developer — React / HTML / CSS</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <aside class="sidebar">
+        <div class="photo">Add Photo</div>
+        <h1>Hi — I'm Your Name</h1>
+        <div class="sub">I build elegant web experiences.</div>
+        <p class="bio">I’m a frontend developer specializing in building (and occasionally designing) exceptional websites, applications, and user interfaces using modern tools like React, Tailwind, and vanilla CSS. I love clean code and polished UI.</p>
+
+        <div style="margin-top:12px">
+          <div class="pill">Location: City, Country</div>
+          <div class="pill" style="margin-left:8px">Open to work</div>
+        </div>
+
+        <div class="socials">
+          <a class="pill" href="#">GitHub</a>
+          <a class="pill" href="#">LinkedIn</a>
+          <a class="pill" href="#">Twitter</a>
+        </div>
+
+        <div style="margin-top:16px">
+          <div style="font-weight:700;margin-bottom:8px">Contact</div>
+          <div style="color:var(--muted);font-size:14px">email@domain.com</div>
+          <div style="color:var(--muted);font-size:14px">+91 99999 99999</div>
+        </div>
+      </aside>
+
+      <main>
+        <section id="about" class="section">
+          <h2>About me</h2>
+          <p style="color:var(--muted)">A short, punchy summary about who you are, what you do, and what you’re looking for. Try 2–3 sentences. Replace this placeholder with your own text.</p>
+        </section>
+
+        <section id="projects" class="section">
+          <h2>Projects</h2>
+          <div class="projects">
+            <article class="card">
+              <h3>Project One</h3>
+              <p>Short summary of the project — tech used, role, link to repo or live demo.</p>
+            </article>
+            <article class="card">
+              <h3>Project Two</h3>
+              <p>Short summary of the project — tech used, role, link to repo or live demo.</p>
+            </article>
+            <article class="card">
+              <h3>Project Three</h3>
+              <p>Short summary of the project — tech used, role, link to repo or live demo.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills" class="section">
+          <h2>Skills</h2>
+          <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">React</div>
+            <div class="skill">Tailwind</div>
+            <div class="skill">Git</div>
+            <div class="skill">Figma</div>
+          </div>
+        </section>
+
+        <section id="contact" class="section">
+          <h2>Contact</h2>
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Replace with your form handling');">
+            <input type="text" placeholder="Your name" required />
+            <input type="email" placeholder="Email" required />
+            <input type="text" placeholder="Subject" style="grid-column:span 2;" />
+            <textarea placeholder="Message" required></textarea>
+            <button class="btn" type="submit" style="grid-column:span 2;">Send message</button>
+          </form>
+        </section>
+
+        <footer>
+          <div>© <span id="year"></span> Your Name</div>
+          <div>Built with ❤️ — HTML & CSS</div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
